@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+/* Navbar */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #1b4024;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  animation: fadeIn 1s ease;
+}
+.sawir{
+
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+              url("https://i.pinimg.com/736x/ea/40/16/ea4016b18accb45334fb5b6b347fc2e0.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+  height: 500px;
+   animation: fadeIn 2s ease; 
+
+}
+
+.sawir img{
+height: 400px;
+}
+.menu{
+  display:none;
+}
+.header .logo {
+  font-size: 1.8rem;
+}
+
+.list-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.list-links li a {
+  text-decoration: none;
+  color: white;
+  padding: 5px 10px;
+  transition: all 0.3s ;
+}
+
+.list-links li a.active, .list-links li a:hover {
+  background-color: rgba(255,255,255,0.2);
+  border-radius: 5px;
+  transform: scale(1.1);
+}
+
+/* About Section */
+.about {
+  padding: 80px 10%;
+  text-align: center;
+  background: #f9fafb;
+}
+.about h1 {
+  font-size: 2rem;
+  color: #047857;
+}
+.about h2 {
+  margin-top: 10px;
+  color: #065f46;
+}
+.about p {
+  margin: 15px auto;
+  max-width: 700px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Mission, Vision, Impact */
+.dhexe {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 60px 10%;
+  background: #ecfdf5;
+  text-align: center;
+}
+.card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-8px);
+}
+.card i {
+  color: #047857;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+.card h3 {
+  color: #065f46;
+  margin-bottom: 10px;
+}
+
+/* Waste Collection Areas */
+.waste-areas {
+  padding: 80px 10%;
+  background-color: #f0fdf4;
+  text-align: center;
+  animation: fadeIn 1.5s ease;
+}
+.waste-areas h2 {
+  color: #047857;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+.waste-areas .intro {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  color: #444;
+  font-size: 1rem;
+}
+.area-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+.area-card {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.area-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+.area-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.area-card h3 {
+  color: #047857;
+  margin: 15px 0 5px;
+  font-size: 1.2rem;
+}
+.area-card p {
+  padding: 0 15px 20px;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* History */
+.history {
+  /* background-color: #2f6442; */
+  padding: 80px 10%;
+  background: #f9fafb;
+  text-align: center;
+}
+.history h2 {
+  color: #047857;
+  margin-bottom: 10px;
+}
+.history p {
+  max-width: 800px;
+  margin: 0 auto;
+  color: #444;
+  line-height: 1.7;
+}
+
+/* Footer */
+.footer {
+  background: #065f46;
+  color: white;
+  padding: 40px 10%;
+}
+.footer .f-all {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+.footer h2 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  color: #bbf7d0;
+}
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+.footer ul li {
+  margin: 5px 0;
+}
+.footer hr {
+  border: none;
+  height: 1px;
+  background: #bbf7d0;
+  margin: 20px 0;
+}
+.footer p {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #d1fae5;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 768px) {
+.header{
+  flex-direction: column;
+}
+  .list-links {
+    display: none;
+  }
+
+  .menu{
+    display: block;
+    position: absolute;
+    right: 10px;
+    margin-top: 20px;
+  } 
+
+  .list-links.active {
+    right: 10px;
+  }
+  .footer{
+    height: auto;
+  }
+  .f-all{
+  flex-direction: column;
+  padding-left: 80px;
+  }
+  .footer p{
+    padding-left: 2px;
+  }
+}
